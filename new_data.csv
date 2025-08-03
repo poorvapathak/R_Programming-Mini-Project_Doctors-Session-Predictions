@@ -1,0 +1,6 @@
+NPI,Usage Time (mins),Login Time,Logout Time,State,Region,Speciality
+10030001,30,2023-06-10 09:00:00,2023-06-10 09:30:00,NY,East,Cardiology
+10030002,45,2023-06-10 10:15:00,2023-06-10 11:00:00,CA,West,Dermatology
+10030003,25,2023-06-10 11:20:00,2023-06-10 11:45:00,TX,South,Pediatrics
+10030004,60,2023-06-10 13:00:00,2023-06-10 14:00:00,IL,Midwest,Neurology
+10030005,50,2023-06-10 15:10:00,2023-06-10 16:00:00,FL,South,Orthopedics
